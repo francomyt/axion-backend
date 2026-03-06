@@ -1,0 +1,1 @@
+{"version":3,"file":"settings.js","sourceRoot":"","sources":["../../../src/infrastructure/db/settings.ts"],"names":[],"mappings":";;;AAUA,iEAAiE;AACpD,QAAA,gBAAgB,GAAgB;IACzC,iBAAiB,EAAE;QACf,MAAM,EAAE,IAAI;QACZ,KAAK,EAAE,IAAI;QACX,SAAS,EAAE,kBAAkB;QAC7B,SAAS,EAAE,eAAe;QAC1B,WAAW,EAAE,2JAA2J;KAC3K;CACJ,CAAA"}
